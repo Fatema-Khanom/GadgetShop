@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect fill="url(#grad1)" width="400" height="300"/>
+  <g transform="translate(200, 150)">
+    <circle fill="rgba(255,255,255,0.2)" r="80"/>
+    <path fill="white" d="M-30,-40 L30,-40 L30,20 C30,35 15,45 0,45 C-15,45 -30,35 -30,20 Z"/>
+    <rect fill="white" x="-25" y="-25" width="20" height="40" rx="3"/>
+    <rect fill="white" x="5" y="-25" width="20" height="40" rx="3"/>
+    <circle fill="#667eea" cx="-15" cy="-10" r="3"/>
+    <circle fill="#667eea" cx="15" cy="-10" r="3"/>
+  </g>
+  <text x="50%" y="85%" font-family="Arial, sans-serif" font-size="18" fill="white" text-anchor="middle" font-weight="600">UltraPhone X</text>
+</svg>
